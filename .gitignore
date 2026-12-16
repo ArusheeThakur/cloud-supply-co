@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.agents/skills/
+.claude/skills/
+.env.local
+.env.*.local
+.DS_Store
